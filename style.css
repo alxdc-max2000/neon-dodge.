@@ -1,2 +1,125 @@
 
-Crear archivo HTML.
+/* CONFIGURACION GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050510;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+/* CONTENEDOR DEL JUEGO */
+.game-container {
+    width: 100%;
+    max-width: 420px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+
+/* TITULO */
+h1 {
+    color: #00eaff;
+    font-size: 32px;
+    margin-bottom: 20px;
+    text-shadow:
+        0 0 5px #00eaff,
+        0 0 15px #008cff;
+    letter-spacing: 3px;
+}
+
+/* PUNTUACION */
+.score {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* AREA DEL JUEGO */
+canvas {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    margin: auto;
+    background: #09091b;
+    border: 2px solid #00eaff;
+    border-radius: 12px;
+    box-shadow:
+        0 0 10px #00eaff,
+        0 0 25px #0055ff;
+}
+
+/* MENSAJE DE INICIO */
+#message {
+    position: absolute;
+    top: 53%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 85%;
+    padding: 20px;
+    background: rgba(5, 5, 20, 0.92);
+    border: 1px solid #a000ff;
+    border-radius: 12px;
+    z-index: 2;
+}
+
+#message h2 {
+    color: #00eaff;
+    margin-bottom: 15px;
+}
+
+/* BOTONES */
+button {
+    background: #101040;
+    color: #00eaff;
+    border: 2px solid #00eaff;
+    padding: 13px 25px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+
+button:active {
+    background: #00aaff;
+    color: black;
+}
+
+/* CONTROLES MOVILES */
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 20px;
+}
+
+.controls button {
+    width: 90px;
+    height: 60px;
+    font-size: 26px;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* PANTALLAS PEQUEÑAS */
+@media (max-width: 380px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    .game-container {
+        padding: 10px;
+    }
+}
