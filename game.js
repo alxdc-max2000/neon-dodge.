@@ -280,4 +280,3 @@ document.addEventListener("keyup", event => {
 
 // DIBUJO INICIAL
 drawGame();
-Crear archivo HTML.
